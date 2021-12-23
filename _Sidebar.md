@@ -1,22 +1,22 @@
-# [[Home|Home]]
+# [Home](Home)
 
-## [[Preliminary Setup|Preliminary-Setup]]
+## [Frequently Asked Questions](Frequently-Asked-Questions)
 
-* [[Freqtrade Setup and Syncing with Private Repo|Preliminary-Setup#freqtrade-setup-and-syncing-with-private-repo]]
-* [[VPS Bot Hosting|Preliminary-Setup#vps-bot-hosting]]
-* [[General Configs|Preliminary-Setup#general-configs]]
+* [General Questions](Frequently-Asked-Questions#general-questions)
+* [Strategy Questions](Frequently-Asked-Questions#strategy-questions)
+* [Docker Questions](Frequently-Asked-Questions#docker-questions)
+* [Proxies and Freqtrade Forks Questions](Frequently-Asked-Questions#proxies-and-freqtrade-forks-questions)
 
-## [[NFI Specific Configs|NFI-Specific-Configs]]
+## [Preliminary Setup](Preliminary-Setup)
 
-## [[How It Works|How-It-Works]]
+* [Freqtrade Setup and Syncing with Private Repo](Preliminary-Setup#freqtrade-setup-and-syncing-with-private-repo)
+* [VPS Bot Hosting](Preliminary-Setup#vps-bot-hosting)
+* [General Configs](Preliminary-Setup#general-configs)
 
-## [[Extra Tips|Extra-Tips]]
+## [NFI Specific Configs](NFI-Specific-Configs)
 
-## [[Other Resources|Other-Resources]]
+## [How It Works](How-It-Works)
 
-## [[Frequently Asked Questions|Frequently-Asked-Questions]]
+## [Extra Tips](Extra-Tips)
 
-* [[General Questions|Frequently-Asked-Questions#general-questions]]
-* [[Strategy Questions|Frequently-Asked-Questions#strategy-questions]]
-* [[Docker Questions|Frequently-Asked-Questions#docker-questions]]
-* [[Proxies and Freqtrade Forks Questions|Frequently-Asked-Questions#proxies-and-freqtrade-forks-questions]]
+## [Other Resources](Other-Resources)
