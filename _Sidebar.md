@@ -1,15 +1,15 @@
-[**Home**](https://github.com/iterativv/NostalgiaForInfinity/wiki)
+# [[Home|Home]]
 
-[**Preliminary Setup**](https://github.com/iterativv/NostalgiaForInfinity/wiki/Preliminary-Setup)
+## [[Preliminary Setup|Preliminary-Setup]]
 
-* [Freqtrade Setup and Syncing with Private Repo](https://github.com/iterativv/NostalgiaForInfinity/wiki/Preliminary-Setup#freqtrade-setup-and-syncing-with-private-repo)
-* [VPS Bot Hosting](https://github.com/iterativv/NostalgiaForInfinity/wiki/Preliminary-Setup#vps-bot-hosting)
-* [General Configs](https://github.com/iterativv/NostalgiaForInfinity/wiki/Preliminary-Setup#general-configs)
+* [[Freqtrade Setup and Syncing with Private Repo|Preliminary-Setup#freqtrade-setup-and-syncing-with-private-repo]]
+* [[VPS Bot Hosting|Preliminary-Setup#vps-bot-hosting]]
+* [[General Configs|Preliminary-Setup#general-configs]]
 
-[**NFI Specific Configs**](https://github.com/iterativv/NostalgiaForInfinity/wiki/NFI-Specific-Configs)
+## [[NFI Specific Configs|NFI-Specific-Configs]]
 
-[**How It Works**](https://github.com/iterativv/NostalgiaForInfinity/wiki/How-It-Works)
+## [[How It Works|How-It-Works]]
 
-[**Extra Tips**](https://github.com/iterativv/NostalgiaForInfinity/wiki/Extra-Tips)
+## [[Extra Tips|Extra-Tips]]
 
-[**Other Resources**](https://github.com/iterativv/NostalgiaForInfinity/wiki/Other-Resources)
+## [[Other Resources|Other-Resources]]
