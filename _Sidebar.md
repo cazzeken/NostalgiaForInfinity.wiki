@@ -13,3 +13,10 @@
 ## [[Extra Tips|Extra-Tips]]
 
 ## [[Other Resources|Other-Resources]]
+
+## [[Frequently Asked Questions|Frequently-Asked-Questions]]
+
+* [[General Questions|Frequently-Asked-Questions#general-questions]]
+* [[Strategy Questions|Frequently-Asked-Questions#strategy-questions]]
+* [[Docker Questions|Frequently-Asked-Questions#docker-questions]]
+* [[Proxies and Freqtrade Forks Questions|Frequently-Asked-Questions#proxies-and-freqtrade-forks-questions]]
